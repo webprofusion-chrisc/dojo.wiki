@@ -1,6 +1,3 @@
-# Coder Dojo
-
-
 
 ## Scratch platformer
 
